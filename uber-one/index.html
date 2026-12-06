@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uber One for Uber Eats: $9.99, Student $4.99, Is It Worth It? (December 2026)</title>
+<meta name="description" content="Uber One costs $9.99 a month, $4.99 a month for students, with $0 delivery and up to 10% off. The break-even test shows how many orders a month make it pay.">
+<style>
+:root{
+  --bg:#F6F8F5; --surface:#FFFFFF; --ink:#141414; --ink-soft:#3F4A42; --ink-faint:#6B776D;
+  --line:#E0E4E0; --line-strong:#C9CFC9; --green:#06C167; --green-deep:#04713C;
+  --green-tint:#E7F8EE; --amber-bg:#FFF7E6; --amber-line:#D9A441; --amber-ink:#7A5A00;
+  --radius:14px; --shadow:0 1px 2px rgba(16,42,26,.06); --shadow-hover:0 2px 8px rgba(16,42,26,.10);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+a{color:var(--green-deep)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{background:var(--surface);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px}
+.logo{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--green-deep)}
+nav.main{display:flex;gap:18px;flex-wrap:wrap}
+nav.main a{font-size:15px;font-weight:600;text-decoration:none;color:var(--ink-soft)}
+nav.main a:hover{color:var(--green-deep)}
+.checked-badge{display:inline-flex;align-items:center;gap:6px;background:var(--green-tint);color:var(--green-deep);border:1px solid #B9E8CC;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
+main{padding:28px 0 48px}
+.hero{max-width:780px}
+.hero h1{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:clamp(1.9rem,4.5vw,2.7rem);line-height:1.1;letter-spacing:-.02em;margin:6px 0 14px}
+.hero h1 .accent{box-shadow:inset 0 -.32em 0 #B9E8CC}
+.hero p.lede{font-size:18px;color:var(--ink-soft);margin:0 0 12px;max-width:68ch}
+.hero p.lede strong{color:var(--ink)}
+.note{font-size:14px;color:var(--ink-faint);margin:4px 0 0}
+h2{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:clamp(1.4rem,3vw,1.8rem);line-height:1.15;margin:36px 0 10px;letter-spacing:-.015em}
+h2 + p{color:var(--ink-soft);max-width:72ch;margin:0 0 16px}
+p{max-width:72ch}
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.price-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.price-card h3{margin:0 0 6px;font-size:18px}
+.price-big{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:32px;line-height:1}
+.price-big span{font-size:16px;font-weight:700;color:var(--ink-soft)}
+.price-card ul{margin:12px 0 14px;padding-left:20px;color:var(--ink-soft);font-size:15px}
+.price-card li{margin-bottom:6px}
+.copy-btn{display:inline-block;background:var(--green);color:#fff;border:0;border-radius:9px;padding:10px 14px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;text-decoration:none;text-align:center}
+.copy-btn:hover{background:var(--green-deep)}
+.data-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);font-size:15px}
+.data-table th{background:var(--green-tint);color:var(--green-deep);text-align:left;padding:12px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.data-table td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-soft)}
+.data-table td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
+.callout{border-radius:12px;padding:16px 18px;margin-top:14px}
+.callout.amber{background:var(--amber-bg);border:1px solid var(--amber-line)}
+.callout p{margin:0;color:var(--ink-soft)}
+.verdict{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
+.verdict p{margin:0;color:var(--ink-soft)}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:8px;overflow:hidden}
+.faq summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq details[open ] summary{border-bottom:1px solid var(--line)}
+.faq p{padding:0 16px 14px;margin:0;color:var(--ink-soft);font-size:15px}
+.next-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.next-links a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:var(--ink);font-weight:700;box-shadow:var(--shadow)}
+.next-links a span{display:block;font-weight:400;font-size:14px;color:var(--ink-soft);margin-top:4px}
+.next-links a:hover{border-color:var(--green);color:var(--green-deep)}
+footer.site{background:var(--surface);border-top:1px solid var(--line);padding:22px 0;color:var(--ink-faint);font-size:14px}
+footer.site p{margin:0 0 8px;max-width:72ch}
+@media (max-width:640px){
+  nav.main{display:none}
+  header.site .wrap{padding:14px 20px}
+  .data-table,.data-table tbody,.data-table tr,.data-table td{display:block}
+  .data-table thead{display:none}
+  .data-table tr{border-top:1px solid var(--line);padding:6px 0}
+  .data-table td{border:0;padding:4px 14px}
+  .data-table td:first-child{padding-top:10px}
+  .data-table td:last-child{padding-bottom:10px}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="../">Uber Eats <span>Savings</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#price">Price</a>
+      <a href="#breakeven">Break-even test</a>
+      <a href="#verdict">Verdict</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <span class="checked-badge">Checked Dec 6, 2026</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Uber One for Uber Eats: <span class="accent">$9.99, Student $4.99</span>, Is It Worth It? (December 2026)</h1>
+      <p class="lede">Uber One costs <strong>$9.99 a month</strong> for Uber Eats, and <strong>$4.99 a month</strong> for students after a 4-week trial. It gives $0 delivery on eligible orders and up to 10% off eligible delivery and pickup orders. It only pays if your delivery fees and 10% savings beat $9.99 a month, and this page runs that test with the fee assumption shown.</p>
+      <p class="note">Checked December 6, 2026. Prices must be re-checked on the day this page is published.</p>
+    </section>
+
+    <section id="price" aria-labelledby="price-h">
+      <h2 id="price-h">Uber One for Uber Eats Costs $9.99 a Month in December 2026</h2>
+      <div class="price-grid">
+        <div class="price-card">
+          <h3>Uber One</h3>
+          <div class="price-big">$9.99 <span>/ month</span></div>
+          <ul>
+            <li>$0 delivery on eligible orders over the minimum</li>
+            <li>Up to 10% off eligible delivery and pickup orders</li>
+            <li>5% back on rides as credits, credits expire 60 days</li>
+            <li>Reduced service fees</li>
+            <li>4-week free trial, eligible first-time members only</li>
+            <li>Cancel anytime</li>
+          </ul>
+          <a class="copy-btn" href="https://www.uber.com/us/en/uber-one/" target="_blank" rel="noopener">Redeem on Uber</a>
+          <p class="note">The minimum for $0 delivery varies by storefront. No dollar amount for that minimum was on the official page as read Dec 6.</p>
+        </div>
+        <div class="price-card">
+          <h3>Uber One for Students</h3>
+          <div class="price-big">$4.99 <span>/ month after trial</span></div>
+          <ul>
+            <li>Same core benefits as the $9.99 plan</li>
+            <li>4-week free trial, then $4.99 a month</li>
+            <li>18 or older, student status verified through SheerID</li>
+            <li>$0 delivery on eligible orders over the minimum</li>
+            <li>Up to 10% off eligible delivery and pickup orders</li>
+          </ul>
+          <a class="copy-btn" href="https://www.uber.com/us/en/uber-one/student/" target="_blank" rel="noopener">Redeem on Uber</a>
+          <p class="note">Correct link is uber.com/us/en/uber-one/student/. The version with "/u/" in the address is a 404.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="code-h">
+      <h2 id="code-h">Is There an Uber One Promo Code for December 2026?</h2>
+      <p>No. No Uber One promo code was found in December 2026, in official Uber ads or on the official Uber One page. Uber One needs no code, it is membership only. If you want a code for your first order instead, the best one found is <strong>US36J5H, $15 off a first order of $20 or more</strong>, new users only, no expiry shown, verified in an official Uber ad on Dec 6. The full code list is on the homepage.</p>
+    </section>
+
+    <section id="breakeven" aria-labelledby="breakeven-h">
+      <h2 id="breakeven-h">How Many Uber Eats Orders a Month Make Uber One Pay for Itself?</h2>
+      <p>This is an estimate, not a guarantee. It assumes a $3.99 delivery fee per order, which is a typical fee, not a figure from the official Uber One page. It also assumes the 10% off applies to the full order subtotal, which is only true for eligible orders.</p>
+      <table class="data-table">
+        <thead><tr><th>Order size</th><th>Saving per delivery order, estimate</th><th>Orders to cover $9.99</th><th>Orders to cover $4.99 student</th></tr></thead>
+        <tbody>
+          <tr><td>$15 order</td><td>$3.99 delivery plus $1.50 off, $5.49</td><td>2 orders</td><td>1 order</td></tr>
+          <tr><td>$25 order</td><td>$3.99 delivery plus $2.50 off, $6.49</td><td>2 orders</td><td>1 order</td></tr>
+          <tr><td>$40 order</td><td>$3.99 delivery plus $4.00 off, $7.99</td><td>2 orders</td><td>1 order</td></tr>
+          <tr><td>$25 pickup, no delivery fee</td><td>$2.50 off only</td><td>4 orders</td><td>2 orders</td></tr>
+        </tbody>
+      </table>
+      <p>If you order delivery twice a month at $15 or more, the estimate covers the $9.99 cost. If you only order pickup, you need about 4 orders at $25 to cover $9.99. If you order once a month or less, the trial is the cheaper test, and you should cancel before it ends if it does not pay.</p>
+    </section>
+
+    <section aria-labelledby="memberdays-h">
+      <h2 id="memberdays-h">Uber One Member Days Ended December 1, 2026</h2>
+      <p>Member Days ran Nov 16 to Dec 1, 2026. It offered 60% off an annual membership, $40 off a $100+ Best Buy order Nov 27 to 30, and 15% off Uber gift cards from Nov 28. All three are now past their dates. Do not chase them.</p>
+    </section>
+
+    <section aria-labelledby="amex-h">
+      <h2 id="amex-h">Amex Platinum Uber One Credit Is Separate From Uber Cash</h2>
+      <p>Amex Platinum gives up to $120 a year in Uber One statement credits for an auto-renewing Uber One membership, resetting each calendar year. That is separate from the $200 Uber Cash benefit on the same card page, $15 a month plus a $20 bonus in December. Do not add the two together.</p>
+    </section>
+
+    <section id="verdict" aria-labelledby="verdict-h">
+      <h2 id="verdict-h">Should You Get Uber One for Uber Eats in December 2026?</h2>
+      <div class="verdict">
+        <p>Try the 4-week trial if you order delivery at least twice a month at $15 or more, or if you are a student at $4.99 a month and order at least once a month. Skip it if you order once a month or less, if you only order pickup at small totals, or if your usual restaurants are not eligible for $0 delivery and 10% off. Use the trial to test your own restaurants, then cancel before the trial ends if the saving is less than the monthly cost.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Uber One for Uber Eats FAQ (December 2026)</h2>
+      <details>
+        <summary>Is there an Uber One promo code?</summary>
+        <p>No. No Uber One promo code was found in December 2026. Uber One is membership only, no code is needed. For a first order, the best code found is US36J5H, $15 off a first order of $20 or more, new users only.</p>
+      </details>
+      <details>
+        <summary>Does Uber One work on grocery?</summary>
+        <p>Uber One benefits apply to eligible delivery and pickup orders, including grocery and retail where the storefront is eligible. The $0 delivery minimum and the 10% off both depend on the storefront, and not every item or store is eligible.</p>
+      </details>
+      <details>
+        <summary>Does the trial charge me?</summary>
+        <p>The 4-week trial is for eligible first-time members only. If you are eligible, you are not charged during the trial. You are charged $9.99 a month, or $4.99 a month for students, when the trial ends unless you cancel first.</p>
+      </details>
+      <details>
+        <summary>What happens to my credits if I cancel?</summary>
+        <p>Ride credits are 5% back on rides, and they expire 60 days after they are earned. Cancelling does not extend that date, so use them before they expire.</p>
+      </details>
+      <details>
+        <summary>Is student Uber One the same benefits?</summary>
+        <p>Yes, the same core benefits: $0 delivery on eligible orders over the minimum, up to 10% off eligible delivery and pickup orders, 5% back on rides as credits, and reduced service fees. The price is $4.99 a month after the trial, and student status is verified through SheerID.</p>
+      </details>
+    </section>
+
+    <section aria-labelledby="next-h">
+      <h2 id="next-h">Where to Go Next for Uber Eats Codes and Free Delivery</h2>
+      <div class="next-links">
+        <a href="../">See every verified Uber Eats code for December 2026 on the homepage <span>Homepage, hub</span></a>
+        <a href="../existing-users/">Uber Eats promo codes for existing users, including the Texas and Bay Area codes <span>Existing Users page</span></a>
+        <a href="#">Free delivery on Uber Eats without a promo code <span>Free Delivery page, coming next</span></a>
+        <a href="#">Why your Uber Eats code did not work <span>Why Not Working page, coming next</span></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Uber Eats Savings is an independent site. It is not affiliated with, endorsed by, or sponsored by Uber Technologies, Inc. or Uber Eats.</p>
+    <p>Checked December 6, 2026. Always confirm the final price and eligibility before you check out.</p>
+  </div>
+</footer>
+</body>
+</html>
