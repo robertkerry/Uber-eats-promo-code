@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Uber Eats Savings</title>
+<meta name="description" content="Uber Eats Savings is an independent, US-only site that checks Uber Eats promo codes against official Uber pages and ads, and prints the expiry and verification status of every offer.">
+<link rel="canonical" href="https://ubereatspromocodes.us/about/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "About Uber Eats Savings",
+  "url": "https://ubereatspromocodes.us/about/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ubereatspromocodes.us/" },
+    { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://ubereatspromocodes.us/about/" }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#F6F8F5; --surface:#FFFFFF; --ink:#141414; --ink-soft:#3F4A42; --ink-faint:#6B776D;
+  --line:#E0E4E0; --line-strong:#C9CFC9; --green:#06C167; --green-deep:#04713C;
+  --green-tint:#E7F8EE; --amber-bg:#FFF7E6; --amber-line:#D9A441; --amber-ink:#7A5A00;
+  --expired-bg:#FDECEA; --expired-ink:#B3261E; --radius:14px;
+  --shadow:0 1px 2px rgba(16,42,26,.06); --shadow-hover:0 2px 8px rgba(16,42,26,.10);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+a{color:var(--green-deep)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{background:var(--surface);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px}
+.logo{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--green-deep)}
+nav.main{display:flex;gap:18px;flex-wrap:wrap}
+nav.main a{font-size:15px;font-weight:600;text-decoration:none;color:var(--ink-soft)}
+nav.main a:hover{color:var(--green-deep)}
+.checked-badge{display:inline-flex;align-items:center;gap:6px;background:var(--green-tint);color:var(--green-deep);border:1px solid #B9E8CC;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
+main{padding:28px 0 48px}
+.hero{max-width:780px}
+.hero h1{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:clamp(1.9rem,4.5vw,2.7rem);line-height:1.1;letter-spacing:-.02em;margin:6px 0 14px}
+.hero h1 .accent{box-shadow:inset 0 -.32em 0 #B9E8CC}
+.hero p.lede{font-size:18px;color:var(--ink-soft);margin:0 0 12px;max-width:68ch}
+.hero p.lede strong{color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.filters button{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--green-deep);border-color:var(--green-deep);color:#fff}
+.filters button:focus-visible,.copy-btn:focus-visible,details summary:focus-visible{outline:3px solid #9CC8F2;outline-offset:2px}
+.note{font-size:14px;color:var(--ink-faint);margin:4px 0 0}
+h2{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:clamp(1.4rem,3vw,1.8rem);line-height:1.15;margin:36px 0 10px;letter-spacing:-.015em}
+h2 + p{color:var(--ink-soft);max-width:72ch;margin:0 0 16px}
+.deals{display:flex;flex-direction:column;gap:10px}
+.deal{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.deal:hover{box-shadow:var(--shadow-hover)}
+.deal-main{display:grid;grid-template-columns:110px 1px minmax(0,1fr) auto;gap:0 14px;padding:14px;align-items:center}
+.discount{text-align:center}
+.discount-top{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.discount-big{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:26px;line-height:1.05}
+.discount-label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.divider{border-left:2px dashed var(--line-strong);align-self:stretch}
+.deal h3{font-family:Archivo,system-ui,sans-serif;font-size:16px;line-height:1.3;margin:0 0 4px}
+.deal p{margin:0;font-size:14px;color:var(--ink-soft)}
+.deal p code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;margin-top:6px}
+.pill.verified{background:var(--green-tint);color:var(--green-deep)}
+.pill.listed{background:var(--amber-bg);color:var(--amber-ink)}
+.pill.expired{background:var(--expired-bg);color:var(--expired-ink)}
+.meta{font-size:13px;color:var(--ink-faint);margin-top:6px}
+.copy-btn{background:var(--green);color:#fff;border:0;border-radius:9px;padding:10px 14px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.copy-btn:hover{background:var(--green-deep)}
+.copy-btn.copied{background:var(--green-deep)}
+a.copy-btn{display:inline-block;text-decoration:none;text-align:center}
+.deal-actions{display:flex;flex-direction:column;gap:6px}
+.redeem-link{display:block;text-align:center;font-size:13px;font-weight:700;color:var(--green-deep);text-decoration:none;padding:9px 12px;border:1px solid var(--line-strong);border-radius:9px;background:var(--surface);white-space:nowrap}
+.redeem-link:hover{border-color:var(--green);background:var(--green-tint)}
+.find-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.find-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+.find-list b{display:block;margin-bottom:4px}
+.find-list p{margin:0;font-size:14px;color:var(--ink-soft)}
+.callout{border-radius:12px;padding:16px 18px;margin-top:14px}
+.callout.amber{background:var(--amber-bg);border:1px solid var(--amber-line)}
+.callout h3{margin:0 0 8px;font-size:16px}
+.callout ul{margin:0;padding-left:20px}
+.callout li{margin-bottom:8px;font-size:15px}
+.callout li:last-child{margin-bottom:0}
+.data-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);font-size:15px}
+.data-table th{background:var(--green-tint);color:var(--green-deep);text-align:left;padding:12px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.data-table td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-soft)}
+.data-table td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
+.data-table td .when{color:var(--expired-ink);font-weight:700;white-space:nowrap}
+@media (max-width:640px){.data-table,.data-table tbody,.data-table tr,.data-table td{display:block}.data-table thead{display:none}.data-table tr{border-top:1px solid var(--line);padding:6px 0}.data-table td{border:0;padding:4px 14px}.data-table td:first-child{padding-top:10px}.data-table td:last-child{padding-bottom:10px}}
+.method{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.method p{margin:0 0 10px;color:var(--ink-soft)}
+.method p:last-child{margin:0}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:8px;overflow:hidden}
+.faq summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq details[open ] summary{border-bottom:1px solid var(--line)}
+.faq p{padding:0 16px 14px;margin:0;color:var(--ink-soft);font-size:15px}
+.next-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.next-links a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:var(--ink);font-weight:700;box-shadow:var(--shadow)}
+.next-links a span{display:block;font-weight:400;font-size:14px;color:var(--ink-soft);margin-top:4px}
+.next-links a:hover{border-color:var(--green);color:var(--green-deep)}
+footer.site{background:var(--surface);border-top:1px solid var(--line);padding:22px 0;color:var(--ink-faint);font-size:14px}
+footer.site p{margin:0 0 8px;max-width:72ch}
+.hidden{display:none !important}
+@media (max-width:640px){
+  .deal-main{grid-template-columns:84px 1px minmax(0,1fr);grid-template-rows:auto auto}
+  .deal-actions{grid-column:1 / -1;display:flex;flex-direction:row;gap:8px}
+  .deal-actions .copy-btn,.deal-actions .redeem-link{flex:1;justify-self:stretch;text-align:center}
+  .copy-btn{grid-column:1 / -1;justify-self:stretch;text-align:center}
+  nav.main{display:none}
+  header.site .wrap{padding:14px 20px}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="../">Uber Eats <span>Savings</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="../">Promo codes</a>
+      <a href="../existing-users/">Existing users</a>
+      <a href="../uber-one/">Uber One</a>
+    </nav>
+    <span class="checked-badge">Checked Dec 7, 2026</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <h1>About <span class="accent">Uber Eats Savings</span></h1>
+      <p class="lede">Uber Eats Savings is an independent site for people in the United States who want to know which Uber Eats promo code actually works today. We check each code and deal ourselves, print its expiry and its verification status, and say plainly when there is no code to give.</p>
+    </section>
+
+    <section aria-labelledby="what-h">
+      <h2 id="what-h">What This Site Does</h2>
+      <p>We list Uber Eats promo codes for new users and existing users, no-code restaurant offers, and Uber One pricing with a break-even test. Every page carries the date it was last checked, so you can see how fresh the information is before you try a code at checkout.</p>
+    </section>
+
+    <section aria-labelledby="how-h">
+      <h2 id="how-h">How We Verify an Offer</h2>
+      <p>We check a code against an official Uber page, an official Uber ad, or a working report in the Reddit monthly thread for existing users, and we record which of these it was. A code with no source and no working report does not go on this site. When a code stops working or passes its end date, it moves to the expired list instead of staying up as if it still worked.</p>
+    </section>
+
+    <section aria-labelledby="not-h">
+      <h2 id="not-h">What We Do Not Do</h2>
+      <p>We do not invent a discount to fill a page, hide a code behind a button, or sell codes. The codes on this site are free to copy. We are not Uber, we are not Uber Eats, and Uber does not run, endorse, or sponsor this site.</p>
+    </section>
+
+    <section aria-labelledby="contact-h">
+      <h2 id="contact-h">How to Reach Us</h2>
+      <p>If a code on this site does not work for you, or an expiry date looks wrong, email us at <a href="mailto:contact@ubereatspromocodes.us">contact@ubereatspromocodes.us</a> with the code, the amount you saw, and what happened at checkout. That is usually enough for us to re-check it.</p>
+    </section>
+
+    <section aria-labelledby="next-h">
+      <h2 id="next-h">Where to Go Next</h2>
+      <div class="next-links">
+        <a href="../">See every verified Uber Eats code for December 2026 on the homepage <span>Homepage, hub</span></a>
+        <a href="../existing-users/">Uber Eats promo codes for existing users, including the Texas and Bay Area codes <span>Existing Users page</span></a>
+        <a href="../uber-one/">Uber One for Uber Eats, including the $4.99 student price and the break-even test <span>Uber One page</span></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Uber Eats Savings is an independent site. It is not affiliated with, endorsed by, or sponsored by Uber Technologies, Inc. or Uber Eats.</p>
+    <p>Checked December 7, 2026. Always confirm the final price and eligibility before you check out.</p>
+  </div>
+</footer>
+</body>
+</html>
